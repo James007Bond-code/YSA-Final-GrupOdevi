@@ -1,0 +1,16 @@
+{
+ "ad": "Soru2",
+ "zaman": "2026-12-19T15:27:42+00:00",
+ "plan": {
+  "guven": 0.25,
+  "nms": 0.5,
+  "ortanca": 2026,
+  "ap": "conf 0.001, NMS 0.5"
+ },
+ "dosyalar": {
+  "Soru2/models/yolo_seed42/weights/best.pt": "2f172be8725f12075787e2dd576b278a4d682d6b8d374fe953f556b11b672f3e",
+  "Soru2/models/yolo_seed123/weights/best.pt": "13b1a0d5d94f8dbf162cc51ad1a5db02aeecefa20da567b42faf362f07353c82",
+  "Soru2/models/yolo_seed2026/weights/best.pt": "2db61422e9cdd42ac522664326356f89355c2cd0f0726c7e1ba0e871f2970288",
+  "Soru2/results/split_with_boxes.csv": "d112f2272fed2264037b6c8309a70bca5f905ade612d27f1e5761a2392e022f6"
+ }
+}

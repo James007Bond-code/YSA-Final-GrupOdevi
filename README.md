@@ -17,7 +17,7 @@
 | Soru 2 · YOLO11n | Kutu mAP50-95, 3 tohum | 0,730 ± 0,014 (AP50 0,901) |
 | Soru 3 · Bike Sharing | MAE, kiralama | 3A GRU 29,3 (mevsimsel referans 76,4) · 3C en iyi 57,1 |
 
-Raporun tamamı: `Rapor.pdf`.
+Raporun tamamı: `Rapor.pdf`. Defter (`YSA_Final_Sifirdan_Hizli.ipynb`) L4 üzerindeki tam çalıştırmanın çıktılarıyla birlikte eklenmiştir.
 
 ## Çalıştırma
 

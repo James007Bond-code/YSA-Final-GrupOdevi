@@ -1,0 +1,5 @@
+path: /content/ysa_data/pets_yolo
+train: images/train
+val: images/val
+nc: 8
+names: ['Persian', 'Siamese', 'beagle', 'chihuahua', 'pug', 'samoyed', 'pomeranian', 'great_pyrenees']

@@ -1,0 +1,16 @@
+{
+ "ad": "Soru3",
+ "zaman": "2026-12-19T15:41:04+00:00",
+ "plan": {
+  "temsilciler": {
+   "klasik": "Random Forest",
+   "sinir": "GRU",
+   "guncel": "KAN"
+  }
+ },
+ "dosyalar": {
+  "Soru3/results/soru3_dogrulama.csv": "55a2068bafcae4f3e0a9bf47005be15983d4c451128114b2a0c96f556e86fab8",
+  "Soru3/results/soru3_plan.json": "0af18dc442da1736a6a5d25365236e97382699f6b0e37d3dc93c2be1e5fc75f1",
+  "/content/ysa_data/bike/hour.csv": "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f"
+ }
+}
