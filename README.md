@@ -51,7 +51,7 @@ Tohumlar 42, 123 ve 2026'dır. XAI ve bozulma analizlerinde doğrulama puanı or
 | `kilitler/` | Test öncesi kilit dosyaları |
 | `requirements.txt` | Paketler (sürümler defterin ilk hücre çıktısında) |
 
-**Model ağırlıkları:** Ağırlıklar Google Drive'da tutuluyor ve bu depoya konmadı: ResNet-18 için 9 × 43 MB, YOLO için 3 × ~5 MB. Bağlantı: _Drive bağlantısını buraya ekleyin_. Hazır modeller TorchVision `IMAGENET1K_V1` ve Ultralytics `yolo11n.pt` ile defterden yüklenir.
+**Model ağırlıkları:** Ağırlıklar Google Drive'da tutuluyor ve bu depoya konmadı: ResNet-18 için 9 × 43 MB, YOLO için 3 × ~5 MB. ResNet-18 ağırlıkları (Soru 1): [Drive klasörü](https://drive.google.com/drive/folders/1LFkQeahiLoE1lSBVKAVjFb2m-QnxsodI?usp=sharing). YOLO ağırlıkları Drive'da `YSA_Final_Projesi/Soru2/models/` altındadır. Hazır modeller TorchVision `IMAGENET1K_V1` ve Ultralytics `yolo11n.pt` ile defterden yüklenir.
 
 ## Kaynaklar ve yardım beyanı
 
