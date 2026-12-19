@@ -1,0 +1,11 @@
+# Veri arşivleri ve ağırlıklar depoya konmaz (yönerge s.20)
+*.tar.gz
+*.zip
+data/
+ysa_data/
+*.pt
+*.pth
+*.joblib
+runs/
+__pycache__/
+.ipynb_checkpoints/
