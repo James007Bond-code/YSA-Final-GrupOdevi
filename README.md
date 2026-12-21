@@ -17,6 +17,14 @@
 | Soru 2 · YOLO11n | Kutu mAP50-95, 3 tohum | 0,730 ± 0,014 (AP50 0,901) |
 | Soru 3 · Bike Sharing | MAE, kiralama | 3A GRU 29,3 (mevsimsel referans 76,4) · 3C en iyi 57,1 |
 
+
+### Ek analizler (Bölüm 5–8)
+Yönergenin ilk çalıştırmada eksik kalan maddeleri aynı defterin sonundaki Bölüm 5–8'dedir: Soru 1 ekleri, 2B Faster R-CNN,
+2C YOLO + SAM 2.1, 2D Mask R-CNN, Soru 3'te TabPFN v2 / TabICL v2 / Chronos-2 ve açıklanabilirlik. Bölüm 1–3'ün sonuçları ilk sonuç
+olarak korunur (çıktıları varsa atlanır). Ek bölümler testten önce kendi kilitlerini oluşturur (`Soru2_tespit`, `Soru2_segm`,
+`Soru3_tam`) ve `Soru2_tam/`, `Soru3_tam/` klasörlerine yazar. TabPFN v2 için Colab *Secrets* içinde `TABPFN_TOKEN` gerekir.
+Tek L4 oturumunda ek bölümler yaklaşık 2 saat sürer.
+
 Raporun tamamı: `Rapor.pdf`. Defter (`YSA_Final_Sifirdan_Hizli.ipynb`) L4 üzerindeki tam çalıştırmanın çıktılarıyla birlikte eklenmiştir.
 
 ## Çalıştırma
