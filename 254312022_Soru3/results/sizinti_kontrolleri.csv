@@ -1,0 +1,6 @@
+kontrol,sonuc,islem
+cnt = casual + registered,True,"casual, registered, instant girdide yok"
+hedef saatin hava durumu,True,kullanılmıyor (ana girdi yalnız geçmiş cnt)
+zaman sınırı t ≥ B−1,True,tüm senaryolarda assert ile doğrulandı
+geriye doldurma / iki yönlü enterpolasyon,True,yalnız ileri doldurma (ffill)
+ölçekleyici,True,"yalnız eğitim pencerelerinde fit, testte güncellenmez"

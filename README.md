@@ -25,11 +25,11 @@ olarak korunur (çıktıları varsa atlanır). Ek bölümler testten önce kendi
 `Soru3_tam`) ve `Soru2_tam/`, `Soru3_tam/` klasörlerine yazar. TabPFN v2 için Colab *Secrets* içinde `TABPFN_TOKEN` gerekir.
 Ek bölümler A100'de çalıştırıldı (yaklaşık 2,5 saat).
 
-Raporun tamamı: `Rapor.pdf`. Defter (`YSA_Final_Sifirdan_Hizli.ipynb`) tüm bölümlerin çıktılarıyla birlikte eklenmiştir (Bölüm 1–3 L4, Bölüm 5–8 A100). Soru 2 için ilk çalıştırmanın 0,730 değeri Ultralytics'in kendi doğrulama koduyla bulunmuştu; raporda dört model ortak kodla ölçüldüğü için 2A 0,703'tür.
+Raporun tamamı: `Rapor.pdf`. Defter (`main.ipynb`) tüm bölümlerin çıktılarıyla birlikte eklenmiştir (Bölüm 1–3 L4, Bölüm 5–8 A100). Soru 2 için ilk çalıştırmanın 0,730 değeri Ultralytics'in kendi doğrulama koduyla bulunmuştu; raporda dört model ortak kodla ölçüldüğü için 2A 0,703'tür.
 
 ## Çalıştırma
 
-1. `YSA_Final_Sifirdan_Hizli.ipynb` dosyasını Google Colab'da açın. Çalışma zamanı olarak GPU seçin; bu çalışmada L4 kullanıldı.
+1. `main.ipynb` dosyasını Google Colab'da açın. Çalışma zamanı olarak GPU seçin; bu çalışmada L4 kullanıldı.
 2. **Tümünü çalıştır**'a basın. Drive izni bir kez sorulur. Çıktılar `MyDrive/YSA_Final_Projesi/` altına yazılır.
 3. Veri her oturumda resmî kaynaklardan indirilir:
    - [Oxford-IIIT Pet](https://www.robots.ox.ac.uk/~vgg/data/pets/)
@@ -51,15 +51,23 @@ Tohumlar 42, 123 ve 2026'dır. XAI ve bozulma analizlerinde doğrulama puanı or
 
 ## Dosyalar
 
+Teslim düzeni yönergeye göredir: her soru `OgrenciNo_SoruX` klasöründe, kendi README, Rapor.pdf, requirements, config, results ve models bağlantısıyla. Üç soru tek ortak defteri paylaştığı için kod kökte durur.
+
 | Yol | İçerik |
 |---|---|
-| `YSA_Final_Sifirdan_Hizli.ipynb` | Tek başlangıç noktası: veri, eğitim, çıkarım, değerlendirme |
-| `SoruX/results/` | Bölünme, koşu bazlı metrikler, test tahminleri, açıklama ve bozulma ölçümleri (CSV/JSON) |
-| `SoruX/figures/` | Rapordaki şekiller |
+| `main.ipynb` | Tek başlangıç noktası: veri, eğitim, çıkarım, değerlendirme (tüm çıktılarıyla) |
+| `Rapor.pdf` | Tam rapor (üç soru) |
+| `254312022_Soru1/` | Soru 1: ResNet-18 (Bölüm 1 ve 5) |
+| `254312022_Soru2/` | Soru 2: 2A–2D tespit ve segmentasyon (Bölüm 2, 6, 7) |
+| `254312022_Soru3/` | Soru 3: Bike Sharing (Bölüm 3 ve 8) |
 | `kilitler/` | Test öncesi kilit dosyaları |
 | `requirements.txt` | Paketler (sürümler defterin ilk hücre çıktısında) |
 
-**Model ağırlıkları:** Ağırlıklar Google Drive'da tutuluyor ve bu depoya konmadı: ResNet-18 için 9 × 43 MB, YOLO için 3 × ~5 MB. ResNet-18 ağırlıkları (Soru 1): [Drive klasörü](https://drive.google.com/drive/folders/1LFkQeahiLoE1lSBVKAVjFb2m-QnxsodI?usp=sharing). YOLO ağırlıkları Drive'da `YSA_Final_Projesi/Soru2/models/` altındadır. Hazır modeller TorchVision `IMAGENET1K_V1` ve Ultralytics `yolo11n.pt` ile defterden yüklenir.
+Her soru klasöründe: `README.md`, `Rapor.pdf` (raporun o sorunun bölümü), `requirements.txt`, `config/`, `results/` (CSV/JSON), `figures/`, `models/README.md` (ağırlık bağlantıları).
+
+Klasör adlarındaki öğrenci numarası grup koordinatörünündür (Süleyman Balsak). Grup üyeleri ve görevler yukarıdaki tabloda.
+
+**Model ağırlıkları:** Ağırlıklar boyut nedeniyle depoya konmadı; Drive bağlantıları her sorunun `models/README.md` dosyasındadır. Veri arşivleri de depoya konmadı (yönerge).
 
 ## Kaynaklar ve yardım beyanı
 

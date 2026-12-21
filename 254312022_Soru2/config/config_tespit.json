@@ -1,0 +1,41 @@
+{
+  "proje": "Soru2_tespit",
+  "deneyler": [
+    "2A YOLO11n (yolo11n.pt, COCO)",
+    "2B Faster R-CNN ResNet-50 FPN (COCO_V1)"
+  ],
+  "epoch": 20,
+  "sabir": 4,
+  "erken_durdurma": "doğrulama kutu mAP50-95",
+  "batch": {
+    "2A": 8,
+    "2B": 8
+  },
+  "optimizer": "AdamW lr=1e-4 wd=1e-4",
+  "artirma": "yalnız yatay çevirme p=0.5 (mozaik ve diğerleri kapalı)",
+  "hassasiyet": "AMP (FP16 karışık) eğitim ve çıkarım",
+  "girdi": "uzun kenar 640 (YOLO: letterbox dolgu 114; Faster R-CNN: min_size=max_size=640 yeniden ölçek)",
+  "ap": {
+    "skor_alt": 0.001,
+    "nms": 0.5,
+    "maks_tespit": 100
+  },
+  "esik_izgarasi": {
+    "guven": [
+      0.1,
+      0.25,
+      0.5,
+      0.75
+    ],
+    "nms": [
+      0.3,
+      0.5,
+      0.7
+    ]
+  },
+  "tohumlar": [
+    42,
+    123,
+    2026
+  ]
+}

@@ -1,0 +1,9 @@
+cond,id,durum,gercek,tahmin,guven,p_gercek,kapatma_maks_dusus,en_etkili_pencere_nesne_orani
+1C,Persian_22,doğru,Persian,Persian,0.9746387,0.9746387,0.07749927,1.0
+1D,Persian_22,doğru,Persian,Persian,0.9936087,0.9936087,0.040559232,1.0
+1C,Persian_99,doğru,Persian,Persian,0.98392326,0.98392326,0.0068690777,0.6953781512605042
+1D,Persian_99,doğru,Persian,Persian,0.9954705,0.9954705,0.004021108,1.0
+1C,samoyed_91,yanlış,samoyed,samoyed,0.5443642,0.5443642,0.4356359,0.5570652173913043
+1D,samoyed_91,yanlış,samoyed,chihuahua,0.2844225,0.23729199,0.21515962,1.0
+1C,great_pyrenees_194,yanlış,great_pyrenees,great_pyrenees,0.52288103,0.52288103,0.2238164,1.0
+1D,great_pyrenees_194,yanlış,great_pyrenees,beagle,0.48483884,0.40161666,0.1962222,1.0

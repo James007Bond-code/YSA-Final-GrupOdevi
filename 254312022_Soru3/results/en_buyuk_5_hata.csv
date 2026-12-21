@@ -1,0 +1,6 @@
+senaryo,model,tahmin_zamani,hedef_zamani,gercek,tahmin,ay,gun,saat_tipi,mutlak_hata,hata,holiday,workingday,weathersit,temp,hum,windspeed,olasi_neden
+3A,TabICL v2,2012-10-02 07:00:00,2012-10-02 08:00:00,134.0,519.7611694335938,Ekim,hafta içi,yoğun,385.76116943359375,385.76116943359375,0,1,3,0.6,0.88,0.0,kötü hava (weathersit ≥ 3)
+3A,TabICL v2,2012-10-19 16:00:00,2012-10-19 17:00:00,425.0,763.5177001953125,Ekim,hafta içi,yoğun,338.5177001953125,338.5177001953125,0,1,3,0.62,0.69,0.3582,kötü hava (weathersit ≥ 3)
+3A,TabICL v2,2012-11-21 16:00:00,2012-11-21 17:00:00,374.0,675.6035766601562,Kasım,hafta içi,yoğun,301.60357666015625,301.60357666015625,0,1,1,0.4,0.4,0.1642,ani rejim değişimi / önceki saatlerle uyumsuz talep
+3A,TabICL v2,2012-10-19 06:00:00,2012-10-19 07:00:00,154.0,428.1168823242188,Ekim,hafta içi,diğer,274.1168823242188,274.1168823242188,0,1,3,0.54,0.94,0.0,kötü hava (weathersit ≥ 3)
+3A,TabICL v2,2012-10-02 06:00:00,2012-10-02 07:00:00,260.0,511.201416015625,Ekim,hafta içi,diğer,251.201416015625,251.201416015625,0,1,3,0.58,0.83,0.1045,kötü hava (weathersit ≥ 3)

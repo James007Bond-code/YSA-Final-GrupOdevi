@@ -1,0 +1,65 @@
+{
+  "proje": "Soru3",
+  "hedef": "cnt (orijinal birim)",
+  "ana_olcut": "MAE (seçim: doğrulama)",
+  "senaryolar": {
+    "3A": [
+      24,
+      1
+    ],
+    "3B": [
+      168,
+      1
+    ],
+    "3C": [
+      168,
+      24
+    ]
+  },
+  "bolunme": {
+    "egitim": "< 2012-07-01",
+    "dogrulama": "< 2012-10-01",
+    "test": "< 2013-01-01",
+    "kural": "hedef saatine göre; t ≥ B−1"
+  },
+  "girdi": "yalnız geçmiş cnt, eksikler yalnız geçmişten ileri doldurulur; casual, registered, instant ve hava durumu kullanılmaz",
+  "olcekleme": "z-skor yalnız eğitimde",
+  "nn": {
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "batch": 64,
+    "kayip": "MSE",
+    "max_epoch": 30,
+    "sabir": "5 epoch doğrulama MAE",
+    "hedef": "standardize, ölçümden önce geri dönüştürülür"
+  },
+  "modeller": {
+    "referans": [
+      "son gözlem y(t)",
+      "mevsimsel y(t+h−24)"
+    ],
+    "klasik": [
+      "LinearRegression",
+      "SVR RBF",
+      "RandomForest 200"
+    ],
+    "sinir": [
+      "MLP 128→64",
+      "1D-CNN 32→64 k=3",
+      "LSTM 64",
+      "GRU 64"
+    ],
+    "guncel": [
+      "KAN [W,16,1] sıfırdan",
+      "TabPFN v2",
+      "TabICL v2",
+      "Chronos-2 (medyan)"
+    ]
+  },
+  "tohumlar": [
+    42,
+    123,
+    2026
+  ],
+  "tabpfn_baglam_ust_siniri": 10000
+}

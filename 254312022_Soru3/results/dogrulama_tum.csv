@@ -1,0 +1,57 @@
+senaryo,model,ozellik,haric,tohum,val_MAE,durum
+3A,Son gözlem,ham,,,95.18070652173913,tamam
+3A,Mevsimsel naive,ham,,,83.69202898550725,tamam
+3A,Linear Regression,ham,,,58.18628960384218,tamam
+3A,SVR,ham,,,36.490478989351686,tamam
+3A,Random Forest,ham,,42.0,35.32237998188406,tamam
+3A,Random Forest,ham,,123.0,35.096456068840574,tamam
+3A,Random Forest,ham,,2026.0,35.34081748188406,tamam
+3A,MLP,ham,,42.0,31.7868908878369,tamam
+3A,MLP,ham,,123.0,30.303563414215773,tamam
+3A,MLP,ham,,2026.0,32.33441556051864,tamam
+3A,1D-CNN,ham,,42.0,51.391950298343666,tamam
+3A,1D-CNN,ham,,123.0,48.64301914076487,tamam
+3A,1D-CNN,ham,,2026.0,47.34980799386572,tamam
+3A,LSTM,ham,,42.0,32.180946609726604,tamam
+3A,LSTM,ham,,123.0,31.631170043032583,tamam
+3A,LSTM,ham,,2026.0,33.25100416626673,tamam
+3A,GRU,ham,,42.0,31.35874020439814,tamam
+3A,GRU,ham,,123.0,31.14285881759302,tamam
+3A,GRU,ham,,2026.0,30.5477546480397,tamam
+3A,KAN,ham,,42.0,33.97962252135672,tamam
+3A,KAN,ham,,123.0,34.27634534660214,tamam
+3A,KAN,ham,,2026.0,34.058604390110716,tamam
+3A,TabPFN v2,ham,,,27.890247816711526,tamam
+3A,TabICL v2,ham,,,26.880857782087464,tamam
+3A,Chronos-2,ham,,,63.72173378087472,tamam
+3A,Linear Regression (10000 satır),ham,,42.0,58.150436342592,tamam
+3A,Random Forest (10000 satır),ham,,42.0,35.32237998188406,tamam
+3B,Son gözlem,ham,,,95.18070652173913,tamam
+3B,Mevsimsel naive,ham,,,83.69202898550725,tamam
+3B,Random Forest,ham,,42.0,35.25221240942029,tamam
+3B,Random Forest,ham,,123.0,35.68913269927537,tamam
+3B,Random Forest,ham,,2026.0,35.515144927536234,tamam
+3B,GRU,ham,,42.0,30.070651879769066,tamam
+3B,GRU,ham,,123.0,29.32550964047044,tamam
+3B,GRU,ham,,2026.0,29.672637566930845,tamam
+3B,TabICL v2,ham,,,25.488047966274664,tamam
+3C,Son gözlem,ham,,,84.18764302059496,tamam
+3C,Mevsimsel naive,ham,,,84.18764302059496,tamam
+3C,Random Forest,ham,,42.0,54.74316018306636,tamam
+3C,Random Forest,ham,,123.0,54.58819908466819,tamam
+3C,Random Forest,ham,,2026.0,54.46618535469108,tamam
+3C,GRU,ham,,42.0,62.58828138508312,tamam
+3C,GRU,ham,,123.0,63.67743631184646,tamam
+3C,GRU,ham,,2026.0,63.99474915939488,tamam
+3C,TabICL v2,ham,,,44.30932779770421,tamam
+3B,Random Forest,zengin,,42.0,34.777710597826086,tamam
+3B,Random Forest,zengin,,123.0,35.27226449275363,tamam
+3B,Random Forest,zengin,,2026.0,35.287060688405795,tamam
+3B,MLP,ham,,42.0,30.43331907160472,tamam
+3B,MLP,ham,,123.0,31.449445362329783,tamam
+3B,MLP,ham,,2026.0,31.15421215556832,tamam
+3B,MLP,zengin,,42.0,29.895035351943765,tamam
+3B,MLP,zengin,,123.0,32.31036882118011,tamam
+3B,MLP,zengin,,2026.0,31.865305338945724,tamam
+3B,Random Forest,zengin,takvim,42.0,35.539805253623186,tamam
+3B,Random Forest,zengin,ozet,42.0,34.73848958333334,tamam

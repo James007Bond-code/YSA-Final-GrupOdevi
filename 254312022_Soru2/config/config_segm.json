@@ -1,0 +1,36 @@
+{
+  "proje": "Soru2_segm",
+  "deneyler": [
+    "2C YOLO11n kutuları + SAM 2.1 Hiera Tiny (dondurulmuş)",
+    "2D Mask R-CNN ResNet-50 FPN (COCO_V1)"
+  ],
+  "2D": {
+    "epoch": 20,
+    "sabir": 4,
+    "batch": 8,
+    "optimizer": "AdamW lr=1e-4 wd=1e-4",
+    "erken_durdurma": "doğrulama kutu mAP50-95",
+    "hedef": "trimap=1 pozitif; sınır (3) ikili hedefte negatif tarafta, ölçümde iki maskeden çıkarılır"
+  },
+  "2C": {
+    "sam": "facebook/sam2.1-hiera-tiny",
+    "istem": "her kutu ayrı, multimask_output=False",
+    "girdi": "özgün RGB",
+    "bellek": "her fotoğrafta sıfırlanır"
+  },
+  "hassasiyet": "2D: AMP (FP16 karışık); SAM: FP32",
+  "maske": {
+    "esik": 0.5,
+    "sinir_toleransi_px": 2,
+    "maks_maske_tespit": 20
+  },
+  "ap": {
+    "skor_alt": 0.001,
+    "nms": 0.5
+  },
+  "tohumlar": [
+    42,
+    123,
+    2026
+  ]
+}
