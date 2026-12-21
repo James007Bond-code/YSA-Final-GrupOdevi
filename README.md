@@ -5,17 +5,17 @@
 | Ad Soyad | Öğrenci No | Sorumluluk | Defterdeki bölüm |
 |---|---|---|---|
 | Süleyman Balsak | 254312022 | Koordinasyon, Soru 1 veri, EDA, eğitim ve test kilidi | 0, 1.1–1.2 |
-| Seda Erten | 254312008 | Soru 1 test, temsil, Grad-CAM, müdahale, bozulma, maliyet; tartışma | 1.3–1.4 |
-| İlkin Urcan | 244329078 | Soru 2: YOLO11n tespit | 2 |
-| Aslıhan Semiz Varlı | 254329024 | Soru 3: saatlik bisiklet talebi | 3 |
+| Seda Erten | 254312008 | Soru 1 test, temsil, Grad-CAM, müdahale, kapatma haritası, bozulma, maliyet; tartışma | 1.3–1.4, 5 |
+| İlkin Urcan | 244329078 | Soru 2 tespit: 2A YOLO11n, 2B Faster R-CNN, D-RISE, dayanıklılık | 2, 6 |
+| Aslıhan Semiz Varlı | 254329024 | Soru 2 segmentasyon (2C YOLO + SAM 2.1, 2D Mask R-CNN) ve Soru 3 | 3, 7, 8 |
 
 ## Sonuçların özeti
 
 | Proje | Ana ölçüt (test) | Sonuç |
 |---|---|---|
 | Soru 1 · ResNet-18 | Makro F1, 3 tohum | 1A 0,338 ± 0,071 · 1B 0,993 · 1C 0,984 ± 0,003 · 1D 0,978 ± 0,001 |
-| Soru 2 · YOLO11n | Kutu mAP50-95, 3 tohum | 0,730 ± 0,014 (AP50 0,901) |
-| Soru 3 · Bike Sharing | MAE, kiralama | 3A GRU 29,3 (mevsimsel referans 76,4) · 3C en iyi 57,1 |
+| Soru 2 · 2A–2D | Kutu / maske mAP50-95, 3 tohum | 2A kutu 0,703 ± 0,006 · 2B 0,682 · 2D kutu 0,701, maske 0,794 · 2C maske 0,774 |
+| Soru 3 · Bike Sharing | MAE, ortak test hedefleri | TabICL v2: 3A 25,6 · 3B 23,4 · 3C 46,9 (mevsimsel referans 75,0) |
 
 
 ### Ek analizler (Bölüm 5–8)
@@ -23,9 +23,9 @@ Yönergenin ilk çalıştırmada eksik kalan maddeleri aynı defterin sonundaki 
 2C YOLO + SAM 2.1, 2D Mask R-CNN, Soru 3'te TabPFN v2 / TabICL v2 / Chronos-2 ve açıklanabilirlik. Bölüm 1–3'ün sonuçları ilk sonuç
 olarak korunur (çıktıları varsa atlanır). Ek bölümler testten önce kendi kilitlerini oluşturur (`Soru2_tespit`, `Soru2_segm`,
 `Soru3_tam`) ve `Soru2_tam/`, `Soru3_tam/` klasörlerine yazar. TabPFN v2 için Colab *Secrets* içinde `TABPFN_TOKEN` gerekir.
-Tek L4 oturumunda ek bölümler yaklaşık 2 saat sürer.
+Ek bölümler A100'de çalıştırıldı (yaklaşık 2,5 saat).
 
-Raporun tamamı: `Rapor.pdf`. Defter (`YSA_Final_Sifirdan_Hizli.ipynb`) L4 üzerindeki tam çalıştırmanın çıktılarıyla birlikte eklenmiştir.
+Raporun tamamı: `Rapor.pdf`. Defter (`YSA_Final_Sifirdan_Hizli.ipynb`) tüm bölümlerin çıktılarıyla birlikte eklenmiştir (Bölüm 1–3 L4, Bölüm 5–8 A100). Soru 2 için ilk çalıştırmanın 0,730 değeri Ultralytics'in kendi doğrulama koduyla bulunmuştu; raporda dört model ortak kodla ölçüldüğü için 2A 0,703'tür.
 
 ## Çalıştırma
 
@@ -34,7 +34,7 @@ Raporun tamamı: `Rapor.pdf`. Defter (`YSA_Final_Sifirdan_Hizli.ipynb`) L4 üzer
 3. Veri her oturumda resmî kaynaklardan indirilir:
    - [Oxford-IIIT Pet](https://www.robots.ox.ac.uk/~vgg/data/pets/)
    - [UCI Bike Sharing](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset)
-4. L4'te süre yaklaşık 30–40 dakikadır. Var olan ağırlıklar yeniden eğitilmez.
+4. Bölüm 1–3 L4'te yaklaşık 30–40 dakika, Bölüm 5–8 A100'de yaklaşık 2,5 saat sürer. Var olan ağırlıklar yeniden eğitilmez.
 
 Bölümler birbirinden bağımsızdır: 0 + 1, 0 + 2 ve 3 ayrı oturumlarda paralel çalıştırılabilir.
 
@@ -43,7 +43,7 @@ Bölümler birbirinden bağımsızdır: 0 + 1, 0 + 2 ve 3 ayrı oturumlarda para
 Her soruda akış aynıdır:
 
 1. Önce yalnız eğitim ve doğrulama çalışır.
-2. Seçilen ayarlar, ortanca koşular ve ağırlıklar SHA-256 ile `kilitler/kilit_SoruX.json` dosyasına yazılır (bu depoda `kilitler/`).
+2. Seçilen ayarlar, ortanca koşular ve ağırlıklar SHA-256 ile `kilitler/` altındaki kilit dosyalarına yazılır: `kilit_Soru1/2/3.json` (ilk çalıştırma), `kilit_Soru2_tespit.json`, `kilit_Soru2_segm.json`, `kilit_Soru3_tam.json` (ek bölümler).
 3. Test ancak kilit doğrulandıktan sonra açılır.
 4. İlk test tahminleri bir kez kaydedilir, üzerine yazılmaz.
 
