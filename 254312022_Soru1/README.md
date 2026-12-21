@@ -14,6 +14,6 @@ Defterdeki bölümler: **Bölüm 1** (1A/1B/1C/1D eğitimi, test, Grad-CAM, PCA/
 |---|---|
 | `Rapor.pdf` | Raporun Soru 1 bölümü (tam rapor: `../Rapor.pdf`) |
 | `config/` | Her koşunun ayarları (`kosu_<deney>_seed<tohum>.json`) |
-| `results/` | Test, doğrulama, bozulma, maliyet, kosinüs, kapatma ve doğru/yanlış örnek tabloları (CSV/JSON/NPZ) |
+| `results/` | Test tahminleri (görüntü kimliği, deney, tohum, gerçek sınıf, 8 sınıf olasılığı: `tahminler_test.csv`), model özeti (`soru1_model_ozeti.csv`), 512 boyutlu test temsilleri (`soru1_temsil_512_test.npz`), doğrulama, bozulma, maliyet, kosinüs, kapatma ve doğru/yanlış örnek tabloları (CSV/JSON/NPZ) |
 | `figures/` | Rapordaki şekiller |
 | `models/` | Ağırlık bağlantısı |
